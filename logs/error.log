@@ -1,0 +1,2 @@
+2026-12-17T06:22:58.158Z POST /api/v1/events -> Event validation failed: eventId: eventId is required
+2026-12-17T06:44:16.426Z POST /api/v1/registrations -> Rahul already has E101 at this time

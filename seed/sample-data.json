@@ -1,0 +1,14 @@
+{
+  "events": [
+    { "eventId": "E101", "name": "Hackathon", "description": "Build innovative solutions with your team.", "seats": 3, "startTime": "10:00", "endTime": "13:00" },
+    { "eventId": "E102", "name": "AI Workshop", "description": "Explore practical artificial intelligence concepts.", "seats": 2, "startTime": "12:00", "endTime": "14:00" },
+    { "eventId": "E103", "name": "Web Development", "description": "Learn and build modern web experiences.", "seats": 4, "startTime": "14:00", "endTime": "16:00" }
+  ],
+  "registrations": [
+    { "studentId": "101", "studentName": "Rahul", "department": "CSE", "email": "rahul@college.edu", "eventId": "E101", "status": "Confirmed" },
+    { "studentId": "102", "studentName": "Priya", "department": "ECE", "email": "priya@college.edu", "eventId": "E101", "status": "Confirmed" },
+    { "studentId": "103", "studentName": "Arjun", "department": "CSM", "email": "arjun@college.edu", "eventId": "E101", "status": "Confirmed" },
+    { "studentId": "104", "studentName": "Sneha", "department": "CSE", "email": "sneha@college.edu", "eventId": "E101", "status": "Waiting" },
+    { "studentId": "105", "studentName": "Kiran", "department": "IT", "email": "kiran@college.edu", "eventId": "E102", "status": "Confirmed" }
+  ]
+}
